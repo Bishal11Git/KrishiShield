@@ -1,0 +1,9 @@
+{
+  "name": "krishishield",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Winter crop watch and cooperative resource coordination",
+  "scripts": { "start": "node app/server.mjs", "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=20" }
+}

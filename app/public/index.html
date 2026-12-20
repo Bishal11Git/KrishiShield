@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214335">
+  <meta name="description" content="KrishiShield: winter crop watch and cooperative resource coordination.">
+  <title>KrishiShield — Winter crop watch</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a href="#overview" class="brand"><span class="brand-mark" aria-hidden="true">✳</span><span>Krishi<span class="brand-accent">Shield</span><small>WINTER CROP WATCH</small></span></a>
+      <nav class="nav">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon" aria-hidden="true">◈</span><span data-i18n="overview">Overview</span></button>
+        <button class="nav-link" data-page="reports"><span class="nav-icon" aria-hidden="true">▤</span><span data-i18n="reports">Field reports</span></button>
+        <button class="nav-link" data-page="resources"><span class="nav-icon" aria-hidden="true">◫</span><span data-i18n="resources">Resource desk</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="co-op"><span class="co-op-icon" aria-hidden="true">K</span><div><strong>KrishiShield Demo</strong><p data-i18n="isolated">Isolated demo workspace</p></div></div>
+        <div class="storage"><span class="dot" id="storage-dot"></span><span id="storage-label">Connecting…</span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><span data-i18n="workspace">Winter operations</span><span class="slash">/</span><strong id="crumb">Overview</strong></div>
+        <div class="top-actions">
+          <label class="sr-only" for="language">Language</label><select id="language" class="language"><option value="en">English</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select>
+          <button id="refresh" class="icon-button" title="Refresh data" aria-label="Refresh data">↻</button>
+        </div>
+      </header>
+      <main id="main">
+        <div id="page"></div>
+      </main>
+      <footer><span>KrishiShield • Winter Hacks 2026</span><span data-i18n="footer">A student prototype. Not a substitute for official agricultural advice.</span><button id="reset-demo" class="text-button" data-i18n="reset">Reset demo</button></footer>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+  <dialog id="form-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
